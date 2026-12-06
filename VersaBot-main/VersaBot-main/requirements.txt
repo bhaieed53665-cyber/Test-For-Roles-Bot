@@ -1,0 +1,5 @@
+discord.py>=2.4.0
+python-dotenv>=1.0.0
+better_profanity>=0.7.0
+aiohttp>=3.9.0
+psycopg2-binary>=2.9.9
